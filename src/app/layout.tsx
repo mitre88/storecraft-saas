@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "StoreCraft — Launch Your Online Store in Minutes",
     description: "The all-in-one commerce platform for creators and entrepreneurs.",
-    url: "https://storecraft.app",
+    url: "https://storecraft-saas.vercel.app",
     siteName: "StoreCraft",
     type: "website",
     images: [{ url: "https://picsum.photos/1200/630?random=og", width: 1200, height: 630 }],
@@ -44,7 +44,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               applicationCategory: "BusinessApplication",
               operatingSystem: "Web",
               description: "The all-in-one commerce platform for creators and entrepreneurs. Launch a stunning online store in minutes.",
-              url: "https://storecraft.app",
+              url: "https://storecraft-saas.vercel.app",
               offers: {
                 "@type": "AggregateOffer",
                 lowPrice: "29",
